@@ -1,0 +1,18 @@
+.oswald-swirl {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+img{
+    width: 500px;
+}
+
+body{
+    text-align: center;
+    font-family: "Oswald", sans-serif;
+    
+    /* background-color: blue; */
+    
+}
